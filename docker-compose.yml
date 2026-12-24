@@ -3,7 +3,7 @@ version: "3.8"
 
 services:
   app:
-    image: ghcr.io/mahn-ke/forecast-by-vincent:latest@sha256:490036c166d08a9299a105070850862d1886cbb06dc3a27aa0fd7ed8057f5d02
+    image: ghcr.io/mahn-ke/forecast-by-vincent:latest@sha256:b64ba89dc45a23346e04f61b8b042ecad2b5073c1c1a3776c43289ccd38bafec
     restart: on-failure:5
     environment:
       - PORT=3000
